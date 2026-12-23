@@ -7,17 +7,17 @@
     "dev": "node ./scripts/build.js --watch"
   },
   "dependencies": {
-    "@grafana/data": "^8.5.27",
-    "@grafana/runtime": "^8.5.27",
-    "@grafana/ui": "^8.5.27",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2"
+    "@grafana/data": "13.4.0",
+    "@grafana/runtime": "13.4.0",
+    "@grafana/ui": "13.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@grafana/sign-plugin": "^3.2.1",
-    "@types/react": "^17.0.83",
-    "@types/react-dom": "^17.0.25",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "esbuild": "^0.23.0",
-    "typescript": "^5.4.5"
+    "typescript": "^7.1.2"
   }
 }
